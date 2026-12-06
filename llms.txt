@@ -1,0 +1,20 @@
+# WFS Climate Check
+
+> WFS Climate Check explains whether Water Freedom System, a DIY atmospheric water generator guide, suits different US climates. Independent; affiliate-funded.
+
+## Facts (checked 6 December 2026)
+- Cooling-condensation AWGs work poorly below about 65°F (18°C) or 30% relative humidity (common rule of thumb).
+- EPA: output highly dependent on temperature and humidity; home units about 1–20 L/day.
+- Energy per liter rises in arid climates (Brenes & Chini 2023).
+- Best US conditions: warm, humid summers (Gulf Coast, Southeast, Hawaii). Weakest: deserts and cold winters.
+- Price reported $39.69; 60-day refund via ClickBank.
+
+## Pages
+- [Home](https://waterfreedomsystem-usa.vercel.app/): Will Water Freedom System work in your climate? A US region-by-region guide to the humidity and temperature DIY air-to-water machines need.
+- [Humid South & Gulf](https://waterfreedomsystem-usa.vercel.app/humid-south-and-gulf-coast/): Air-to-water in the Southeast, Gulf Coast, Florida and Hawaii: why these are the best US climates, what to watch out for, and hurricane-season tips.
+- [Desert Southwest](https://waterfreedomsystem-usa.vercel.app/desert-southwest/): Air-to-water in Arizona, Nevada, New Mexico and inland California: why desert air gives little water, the monsoon exception, and better options.
+- [Midwest & Northeast](https://waterfreedomsystem-usa.vercel.app/midwest-and-northeast/): Air-to-water in the Midwest and Northeast: humid summers work, cold winters don't. How to plan for a seasonal water generator.
+- [West Coast](https://waterfreedomsystem-usa.vercel.app/pacific-northwest-and-west-coast/): Air-to-water on the West Coast: humid but often cool coastal air, dry summers inland, and how to tell if your spot is suitable.
+- [Mountain & cold](https://waterfreedomsystem-usa.vercel.app/mountain-and-cold-climates/): Air-to-water at altitude and in cold climates: low temperatures, dry air and short summers. Why output is limited and what to do instead.
+- [Check your humidity](https://waterfreedomsystem-usa.vercel.app/check-your-local-humidity/): Before buying parts, check your local humidity, temperature and dew point using a hygrometer or National Weather Service data. A simple two-week method.
+- [FAQ](https://waterfreedomsystem-usa.vercel.app/faq/): Climate questions about Water Freedom System: which regions suit it, indoor use, energy costs by region and the safest water plan.
